@@ -1,2 +1,2 @@
 def steps():
-    return ["build", "sign", "broadcast"]
+    return ["build", "sign", "broadcast", "verify"]
